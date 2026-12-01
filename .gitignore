@@ -1,0 +1,11 @@
+node_modules/
+dist/
+coverage/
+*.log
+.DS_Store
+.vite/
+.env
+.env.*
+!.env.example
+dont_open.txt
+*.pem

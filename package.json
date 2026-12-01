@@ -1,0 +1,41 @@
+{
+  "name": "agent-wall",
+  "private": true,
+  "version": "1.0.0",
+  "description": "AgentWall: a deterministic tool-call firewall and prompt-injection policy sandbox for AI agents.",
+  "license": "MIT",
+  "author": "nitnx",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nitnx/agent-wall.git"
+  },
+  "homepage": "https://nitnx.github.io/agent-wall/",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "deploy": "npm run build && gh-pages -d dist"
+  },
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@testing-library/dom": "10.4.2",
+    "@testing-library/react": "16.3.3",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.3.0",
+    "jsdom": "31.0.1",
+    "typescript": "7.0.2",
+    "vite": "8.4.0",
+    "vitest": "5.1.2"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  }
+}
